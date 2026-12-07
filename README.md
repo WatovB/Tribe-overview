@@ -1,73 +1,83 @@
 # Tribe
 
-Tribe is a local-first personal library for files, photos, and video. You point it at folders you already have. It leaves the originals alone, keeps a private catalog on your computer, and lets you browse, search, and ask about what it has read — including while offline.
+Every person gathers a lifetime of material: thoughts written down at midnight, photos and videos, voices of people they love, ideas, projects, and creative work. Most of it ends up scattered across phones, drives, clouds, and accounts, and much of it is never looked at again. Tribe is an attempt to give people meaningful access to all of it, and intelligent tools that can help them understand it, connect it, and build on it. The goal is to help people preserve, understand, organize, connect, use, and create from the information and experiences they accumulate over a lifetime, while keeping ownership of both the material and the understanding drawn from it. A photo library, a storage service, a private group, and an AI that can read your files are all parts of this. None of them is the whole. In a broader sense, Tribe explores how technology and AI can extend human potential.
 
-This repository is an overview. The product source is private.
+**The source is private while Tribe is in active development. Code access is available on request.** This page is a short introduction. The full documentation is in [VISION.md](VISION.md).
 
-## Where it's going
+## Why it matters
 
-Today, a family's life is scattered: photos stuck on old phones, videos on a hard drive in a closet, documents in email, memories in group chats where every photo gets compressed. Sharing a full-quality video means fighting text-message limits, email size caps, or a cloud link that expires. Tribe's goal is to replace all of that with one private system you own. It combines peer-to-peer sharing, Plex-style streaming, messaging, and on-device AI that understands your files.
+Imagine being able to reach decades of your own life as easily as a single file:
 
-### Your library, understood
-- Every photo, video, document, and note in one place, read by AI that runs on your own computer, not someone else's server.
-- Ask in plain words, like "find the videos with the blue car" or "funny moments from this year", and get answers that point back to the real files.
-- Memories: "one year ago"-style resurfacing across everything you own, not just your camera roll.
-- You choose where each file or folder lives: only on this computer, reachable from your other devices, or backed up to optional cloud storage (TribeCloud).
-- Phone auto-upload that sends new photos and videos straight to the drive or folder you pick.
+- **An idea you wrote years ago comes back.** A note you typed on your phone one night resurfaces next to the project you're working on now, and an assistant can show you how your thinking on the subject has changed.
+- **A voice is kept.** A recording of a grandparent telling a story stays with the photos it describes, so a child can hear it long after the person is gone.
+- **A forgotten moment is found in seconds.** You remember a funny scene at a gathering and ask for it in plain words. The answer points to the exact video, at the minute it happens.
+- **Scattered pieces come together.** Photos from three phones, a hard drive of old videos, notes from several apps, and documents from email end up in one place you control, without anything being moved or altered.
+- **Something new comes out of it.** The footage, notes, and conversations from a whole period of your life become a documentary, a book, a family history, or a project you couldn't have assembled by hand.
+- **Your history with AI stays yours.** What an assistant learns about you belongs to you. You choose which assistants can use it, and it goes with you when you switch.
 
-### Tribes: private groups for the people you share a life with
-- A tribe is a private, invite-only group, like your family or a circle of friends. It's never public and never discoverable.
-- Invite people by text, email, or a code, and both sides verify each other before anything is shared.
-- Inside a tribe: shared libraries, smaller group chats, and calls with the members you choose.
-- An existing group chat can become a tribe. Members can contribute storage, and simple moderation keeps things agreed as the group grows.
-- Kid accounts with sensible limits, so the younger ones can browse family history safely.
-- A shared family history and family tree, with a merge flow for when two relatives build the same one.
+These are the kinds of things Tribe is meant to make ordinary. Some exist in early form today, and most are planned. [What is real today](#what-is-real-today) says which is which.
 
-### Sharing that just works
-- Send any file at full quality and any size: no blurry text-message photos and no email attachment limits.
-- Share links that work even for people who don't have Tribe.
-- Peer-to-peer, encrypted streaming straight from each other's libraries, with no central server, a relay fallback when needed, and per-folder control over what each person can see.
+## One foundation
 
-### Your TV, your phone, every screen
-- Open Tribe on your TV and play family videos instantly from your own drives, with YouTube-like custom thumbnails and a scrollable memories feed.
-- Netflix-style profiles on shared devices like the family TV or PC, with optional PINs. You can mark files that never show on shared screens.
-- A phone app that does everything, including a built-in TV remote. Say "make a montage of this year's best moments" and it plays on the TV.
-- Roku first, then the other major TV platforms.
+The different parts of Tribe look like separate products. They come from one base.
 
-### Create with your own material
-- **Workspace:** pull files together and create with AI side by side, from photo and video editing to generation, and eventually full projects like films.
-- **Worlds:** personal spaces built from your library, like a photography gallery, a family history, or a fictional world, shared with your tribe.
+At the bottom are your **originals**: your files, wherever they live, never changed. Above them is a **layer of understanding** that Tribe builds on top: what is in each file, who and what it connects to, when it happened, and what you have said about it. You own this layer as much as the files themselves. You can correct it, review its history, and take it with you. On top of that sit the **capabilities**, which are all different views and uses of the same library and the same understanding:
 
-### Your AI context, owned by you
-- One place for your history with AI: past conversations from every assistant, kept in your library.
-- A personal profile you choose to share with the assistants you authorize, so they actually know you, without each company keeping its own copy.
-- A connector and plugins so outside AI tools can work with your Tribe library, only with your permission.
+- **A library that understands.** Tribe reads your files locally, so you can search and ask questions over what is inside them, not just their names.
+- **Storage at the level you choose.** Each file or folder can stay only on your computer, be reachable from your own devices, be shared through a private group, or be backed up to cloud storage. The same file can be used in all of these ways.
+- **Private groups and sharing (tribes).** A tribe is a private, invite-only group, such as a family, friends, or a team. It draws on the same library, so people can share at full quality, message, pool storage, and work on the same material.
+- **Every screen.** Computer, phone, and TV apps show the same library, so the memories you keep can be watched together on a TV.
+- **Workspace and creation.** Workspace is the place to pull your material together and make something new from it, with AI working alongside you step by step or doing the whole job. It only works well because Tribe already understands your library.
 
-### Runs anywhere, even offline
-- A fully offline Tribe you can install on a PC or carry on a thumb drive.
-- Private by design: originals are never changed, the AI runs locally, and nothing leaves your devices unless you choose to share it.
+Because everything rests on the same foundation, each new capability adds to the others instead of creating another silo.
 
-## What works today
+## How Tribe is being built
 
-- A local account on your own PC, with the catalog stored on that machine and encrypted after setup
-- Add a folder: Tribe lists what is there and fills in the Library and Timeline, with previews
-- Reading controls: you choose which kinds of files Tribe reads more deeply (documents, text in photos, audio and video)
-- Search over the text Tribe has already read
-- Ask answers that quote that text, instead of inventing one
-- The app listens only on your computer. Models download in the app from pinned, checked sources
+Tribe is directed by WatovB ([@WatovB](https://github.com/WatovB)), who does not come from a software engineering background. He has carried this idea for a long time and began working out how to build it in early 2025, first under the names Arvo and then Arcline, before it became Tribe.
 
-## What's next
+Through AI, he is now able to build something that would previously have been far beyond his reach, in both technical skill and resources. Grok is not only helping write code. It runs a whole development process:
 
-In final verification, not released yet: pointing Tribe at a whole drive, watching for changes, and remembering a file if it is moved or copied.
+- **Orchestration:** a Grok Bot plans the work, writes each task, keeps the roadmap, and reports back.
+- **Building:** a Grok Build cloud agent writes the code, one task at a time.
+- **Verification:** a Grok Bot tests every change on a clean copy and reports pass or fail with evidence.
+- **Security:** a Grok Bot reviews changes for privacy and safety risks.
+- **Design:** a Grok Bot reviews how each screen looks and behaves.
+- **Research:** a Grok Bot studies models, tools, and how other apps solved similar problems.
 
-Planned: photo descriptions, notes, suggested events, an assistant connector, and Workspace. Phone and TV layouts, optional cloud, and sharing come later.
+WatovB provides the oversight and direction: he sets the goals, decides what to build, and approves what ships. Nothing merges until it has passed verification and cleared security review.
 
-## How it's built
+There is a parallel here worth noticing. The way Tribe is being built is itself an example of what Tribe is meant to help unlock: a person with a big idea, working alongside AI, able to do what would once have needed a whole team.
 
-Tribe is directed by [WatovB](https://github.com/WatovB), the product owner, working with a squad of AI agents: a builder, a verifier, security, design, research, and an orchestrator. He does not write the code himself. The whole squad runs on Grok: the builder is a Grok Build cloud agent, and the verifier, security, design, research, and orchestrator are Grok Bots. Changes go through a verifier gate and a security review before they land.
+## What is real today
 
-Stack, at a high level: a Python backend, SQLite / SQLCipher, a React and TypeScript app, and local models on a consumer GPU.
+Tribe is early. What follows is working now, on a local account on a PC:
 
-## Status
+- **A local account.** Tribe's catalog (its private index of your files) is stored on that machine and encrypted after setup.
+- **Add a folder.** Tribe lists what is there and fills in the Library and Timeline, with previews.
+- **Reading controls.** You choose which kinds of files Tribe reads more deeply: documents, text in photos, and audio and video.
+- **Search** over the text Tribe has already read.
+- **Ask.** You type a question and get an answer that quotes your files, instead of making one up. If there isn't enough to answer, it says so.
+- **Private by design.** The app listens only on your own computer. AI models download inside the app from pinned, checked sources.
 
-Active development, December 2026. Screenshots from a fresh test account with synthetic files will be added soon.
+## What is being built now
+
+**In final verification, not released yet:** pointing Tribe at a whole drive, watching for changes, and remembering a file if it is moved or copied.
+
+**Planned next, in this order:** photo descriptions, notes intake, suggested events, an assistant connector, and then Workspace.
+
+**Later:** phone and TV layouts, optional cloud storage, sharing, and tribes.
+
+## What more capacity would enable
+
+Development moves at the pace of what a small, AI-run team can build and carefully verify. With more capacity, the same process could go further and faster:
+
+- **Reach the heart of the idea sooner.** Workspace, where people create from their own material, is the goal everything else serves. Getting there means finishing the steps that let Tribe see photos, take in notes, and connect outside assistants.
+- **Understand more kinds of material.** Video, audio, images, and long documents each need their own readers, so that the whole library, not just its text, becomes searchable and connected.
+- **Move from one person to people together.** Sharing, private groups, messaging, and the phone and TV apps are what let a lifetime of material be shared with the people it belongs to.
+- **Handle real-world scale.** Many people hold tens of terabytes and millions of files, and Tribe is being designed to stay fast at that size.
+- **Keep quality high while going faster.** Every change is tested and reviewed before it lands. More capacity would let more of that happen in parallel, without lowering the bar.
+
+## Go deeper
+
+- [Full documentation: the vision, the problems, storage, and the plans in detail](VISION.md)
+- **Status:** active development, December 2026.
