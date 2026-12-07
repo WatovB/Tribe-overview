@@ -6,15 +6,46 @@ This repository is an overview. The product source is private.
 
 ## Where it's going
 
-Most people's lives are scattered across phones, old hard drives, cloud accounts, and AI chats. Tribe's goal is to bring all of it into one private place you own, understand what's in it, and let you make things from it.
+Today, a family's life is scattered: photos stuck on old phones, videos on a hard drive in a closet, documents in email, memories in group chats where every photo gets compressed. Sharing a full-quality video means fighting text-message limits, email size caps, or a cloud link that expires. Tribe's goal is to replace all of that with one private system you own. It combines peer-to-peer sharing, Plex-style streaming, messaging, and on-device AI that understands your files.
 
-- **Your whole life's library, understood.** Every photo, video, document, and note, read by AI that runs on your own computer. You'll be able to ask things like "find the videos with the blue car" or "what did I decide about the house last spring" and get answers that point back to the actual files.
-- **Memories.** Like "one year ago" on your phone, but across everything you own, so old photos, files, and notes come back up on their own.
-- **Your personal context, on your terms.** Tribe becomes the place your history with AI lives: past conversations from every assistant, plus a personal profile you choose to share with the assistants you authorize, so they actually know you without each company keeping its own copy.
-- **Workspace.** Pull files together and create with AI side by side: photo and video editing, generation, and eventually full projects like films, all built from your own material.
-- **Worlds.** Personal spaces you build from your library and share, like a photography gallery, a family history, or a fictional world.
-- **Works anywhere, even offline.** A fully offline Tribe you can install on a PC or carry on a thumb drive, with optional cloud storage (TribeCloud) and sharing with family and friends later.
-- **Open to other tools.** Plugins, plus a connector so outside AI agents can use your Tribe library with your permission.
+### Your library, understood
+- Every photo, video, document, and note in one place, read by AI that runs on your own computer, not someone else's server.
+- Ask in plain words, like "find the videos with the blue car" or "funny moments from this year", and get answers that point back to the real files.
+- Memories: "one year ago"-style resurfacing across everything you own, not just your camera roll.
+- You choose where each file or folder lives: only on this computer, reachable from your other devices, or backed up to optional cloud storage (TribeCloud).
+- Phone auto-upload that sends new photos and videos straight to the drive or folder you pick.
+
+### Tribes: private groups for the people you share a life with
+- A tribe is a private, invite-only group, like your family or a circle of friends. It's never public and never discoverable.
+- Invite people by text, email, or a code, and both sides verify each other before anything is shared.
+- Inside a tribe: shared libraries, smaller group chats, and calls with the members you choose.
+- An existing group chat can become a tribe. Members can contribute storage, and simple moderation keeps things agreed as the group grows.
+- Kid accounts with sensible limits, so the younger ones can browse family history safely.
+- A shared family history and family tree, with a merge flow for when two relatives build the same one.
+
+### Sharing that just works
+- Send any file at full quality and any size: no blurry text-message photos and no email attachment limits.
+- Share links that work even for people who don't have Tribe.
+- Peer-to-peer, encrypted streaming straight from each other's libraries, with no central server, a relay fallback when needed, and per-folder control over what each person can see.
+
+### Your TV, your phone, every screen
+- Open Tribe on your TV and play family videos instantly from your own drives, with YouTube-like custom thumbnails and a scrollable memories feed.
+- Netflix-style profiles on shared devices like the family TV or PC, with optional PINs. You can mark files that never show on shared screens.
+- A phone app that does everything, including a built-in TV remote. Say "make a montage of this year's best moments" and it plays on the TV.
+- Roku first, then the other major TV platforms.
+
+### Create with your own material
+- **Workspace:** pull files together and create with AI side by side, from photo and video editing to generation, and eventually full projects like films.
+- **Worlds:** personal spaces built from your library, like a photography gallery, a family history, or a fictional world, shared with your tribe.
+
+### Your AI context, owned by you
+- One place for your history with AI: past conversations from every assistant, kept in your library.
+- A personal profile you choose to share with the assistants you authorize, so they actually know you, without each company keeping its own copy.
+- A connector and plugins so outside AI tools can work with your Tribe library, only with your permission.
+
+### Runs anywhere, even offline
+- A fully offline Tribe you can install on a PC or carry on a thumb drive.
+- Private by design: originals are never changed, the AI runs locally, and nothing leaves your devices unless you choose to share it.
 
 ## What works today
 
